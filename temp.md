@@ -1,3 +1,5 @@
+
+***
 constructDisplay: function () {
                 var percentParam;
 
@@ -111,3 +113,7 @@ constructDisplay: function () {
                     this.$.codeMngBtn.hidden=true;
                 }
             },
+***
+
+***
+# # ## # 
